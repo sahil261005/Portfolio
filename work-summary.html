@@ -406,7 +406,7 @@
         </article>
       </div>
 
-      <!-- Project 3: RepoLens -->
+      <!-- Project 3: AgentKV -->
       <div class="" >
         <article class="group flex flex-col h-full rounded-2xl border border-cyan-500/30 bg-cyan-950/5 hover:bg-cyan-950/10 transition-all duration-300 overflow-hidden hover:-translate-y-1 hover:shadow-lg p-6">
           <div class="flex items-center justify-between gap-3 mb-4">
@@ -414,43 +414,48 @@
               <span class="w-2 h-2 rounded-full bg-cyan-500"></span>
               live · 2026
             </span>
-            <span class="text-xs font-mono text-theme-text/60">Source Available</span>
+            <a href="https://sahil261005.github.io/AgentKV/" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-700 hover:underline">
+              sahil261005.github.io/AgentKV ↗
+            </a>
           </div>
 
           <div class="mb-3">
             <h3 class="font-mondwest text-2xl md:text-3xl text-theme-text group-hover:text-theme-brand transition-colors">
-              RepoLens – GitHub Intelligence
+              AgentKV – Workflow-Aware KV Cache
             </h3>
             <p class="font-serif italic text-sm text-theme-brand opacity-90 mt-1">
-              Retrieval-intelligence workbench for public GitHub repositories.
+              KV-cache simulator for LLM servers running multi-agent workflows.
             </p>
           </div>
 
           <p class="font-raleway text-sm text-theme-text/70 leading-relaxed mb-4">
-            Asks <em>"of the items retrieved for an answer, which actually appeared in that answer — and which were dead weight?"</em> Features <strong>hybrid (vector + weighted-graph) retrieval</strong> with intent routing and a client-side <strong>"what-if" fusion slider</strong>.
+            In an agent loop, LRU evicts <em>exactly the agent that runs next</em>. AgentKV reads the workflow graph, learns it with a <strong>Markov chain</strong>, and prefetches from a CPU tier, lifting hit rate from <strong>13.1% to 64.9%</strong> and matching the Bélády oracle.
           </p>
 
           <div class="space-y-1.5 p-3 rounded-lg bg-theme-text/5 text-xs font-mono text-theme-text/80 mb-4">
-            <div>❖ Weighted KG (AUTHORED 0.95, RESOLVES 0.90)</div>
-            <div>❖ Intent router (semantic: 80/20, relational: 20/80)</div>
-            <div>❖ Local all-MiniLM-L6-v2 embeddings + NumPy cosine search</div>
-            <div>❖ Recency decay with 0.35 floor + SQLite history lab</div>
+            <div>❖ −63% recomputed prefill on a branching loop</div>
+            <div>❖ 154 ms → 0 ms modeled stall with CPU tier + prefetch</div>
+            <div>❖ Beat LRU on 10 / 10 seeds, never worse across the sweep</div>
+            <div>❖ 80 tests incl. differential checks vs a brute-force cache</div>
           </div>
 
           <div class="flex flex-wrap gap-1.5 mb-6">
             <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Python</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">FastAPI</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">all-MiniLM-L6-v2</span>
             <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">NumPy</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Groq</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">SQLite</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">React</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">FastAPI</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Radix tree</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Markov chains</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Prometheus</span>
           </div>
 
-          <div class="pt-4 mt-auto">
-            <a href="https://github.com/sahil261005" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 text-sm md:text-base font-semibold py-3 px-5 rounded-xl bg-theme-brand text-theme-bg hover:opacity-90 transition-all shadow-sm cursor-pointer">
+          <div class="flex flex-col sm:flex-row gap-3 pt-4 mt-auto">
+            <a href="https://sahil261005.github.io/AgentKV/" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 text-sm md:text-base font-semibold py-3 px-5 rounded-xl bg-theme-brand text-theme-bg hover:opacity-90 transition-all shadow-sm cursor-pointer">
+              <span>View Live Demo</span>
+              <span>↗</span>
+            </a>
+            <a href="https://github.com/sahil261005/AgentKV" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 text-sm md:text-base font-medium py-3 px-5 rounded-xl border border-theme-brand/30 text-theme-brand hover:bg-theme-brand/10 transition-all cursor-pointer">
               <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-              <span>View Source on GitHub</span>
+              <span>GitHub</span>
               <span>↗</span>
             </a>
           </div>
