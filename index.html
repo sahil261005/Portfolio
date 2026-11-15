@@ -256,21 +256,21 @@
                 <a class="bl-link" href="https://github.com/sahil261005" target="_blank" rel="noopener noreferrer"><svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> GitHub</a>
               </div>
             </article>
-            <article class="bl-card" data-project="repolens" tabindex="0" role="button" aria-label="View RepoLens details">
+            <article class="bl-card" data-project="agentkv" tabindex="0" role="button" aria-label="View AgentKV details">
               <div class="bl-top">
-                <span class="bl-meta">Source available</span>
+                <span class="bl-meta">Systems · LLM serving</span>
               </div>
               <div>
-                <h3 class="font-mondwest bl-title">RepoLens</h3>
-                <p class="font-serif italic bl-sub">GitHub retrieval-intelligence workbench.</p>
+                <h3 class="font-mondwest bl-title">AgentKV</h3>
+                <p class="font-serif italic bl-sub">When AI agents take turns, the cache forgets the wrong thing.</p>
               </div>
-              <p class="font-raleway bl-blurb">Shows which retrieved items actually made it into an answer and which were dead weight, using hybrid vector + weighted-graph retrieval.</p>
-              <div class="bl-stats"><div class="bl-stat"><b class="font-mondwest">Vector + Graph</b><span>hybrid retrieval</span></div><div class="bl-stat"><b class="font-mondwest">What-if</b><span>live fusion slider</span></div></div>
-              <div class="bl-tags"><span>Python</span><span>FastAPI</span><span>React</span><span>Groq</span><span>+4</span></div>
+              <p class="font-raleway bl-blurb">A simulator of the KV-cache layer of an LLM server running multi-agent workflows. It shows why LRU <strong>evicts the agent that runs next</strong>, then fixes it by reading the workflow graph, learning it with a <strong>Markov chain</strong>, and prefetching from CPU memory.</p>
+              <div class="bl-stats"><div class="bl-stat"><b class="font-mondwest">13.1% → 64.9%</b><span>hit rate, ties the Bélády oracle</span></div><div class="bl-stat"><b class="font-mondwest">−63%</b><span>recomputed prefill</span></div><div class="bl-stat"><b class="font-mondwest">154 → 0 ms</b><span>modeled stall per request</span></div></div>
+              <div class="bl-tags"><span>Python</span><span>NumPy</span><span>FastAPI</span><span>Radix tree</span><span>Markov chains</span><span>Prometheus</span></div>
               <div class="bl-actions">
                 <span class="bl-open font-raleway">View details <span aria-hidden="true">→</span></span>
-                <a class="bl-link bl-link-primary" href="#repolens-demo">Live demo ↗</a>
-                <a class="bl-link" href="https://github.com/sahil261005" target="_blank" rel="noopener noreferrer"><svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> GitHub</a>
+                <a class="bl-link bl-link-primary" href="https://sahil261005.github.io/AgentKV/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+                <a class="bl-link" href="https://github.com/sahil261005/AgentKV" target="_blank" rel="noopener noreferrer"><svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> GitHub</a>
               </div>
             </article>
             <article class="bl-card bl-locked" aria-label="Next quest, coming soon">
@@ -439,55 +439,82 @@
                   </div>
                 </div>
           </template>
-          <template id="bl-tpl-repolens">
+          <template id="bl-tpl-agentkv">
 
-                <div class="flex-1 flex flex-col gap-4">
-                  <div class="flex items-center justify-between">
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-cyan-500/10 text-cyan-700 border border-cyan-500/20">
-                      <span class="w-2 h-2 rounded-full bg-cyan-500"></span>
-                      live · 2026
-                    </span>
-                    <span class="text-xs font-mono text-theme-text/60">Source Available</span>
-                  </div>
-
+                <div class="p-6 md:p-8 flex flex-col flex-1 gap-4">
                   <div>
-                    <h3 class="font-mondwest text-2xl md:text-4xl text-theme-text group-hover:text-theme-brand transition-colors">
-                      RepoLens – GitHub Retrieval-Intelligence Workbench
-                    </h3>
-                    <p class="font-serif italic text-base md:text-lg text-theme-brand opacity-90 mt-1">
-                      Retrieval-intelligence workbench analyzing answer-overlap vs dead weight in GitHub retrieval.
-                    </p>
+                    <h3 class="font-mondwest text-2xl md:text-4xl text-theme-text">AgentKV – Workflow-Aware KV Cache</h3>
+                    <p class="font-serif italic text-base md:text-lg text-theme-brand opacity-90 mt-1">A simulator of the KV-cache memory layer of an LLM server running multi-agent workflows.</p>
                   </div>
 
                   <p class="font-raleway text-sm md:text-base text-theme-text/80 leading-relaxed">
-                    Asks <em>"of the items retrieved for an answer, which actually appeared in that answer — and which were dead weight?"</em> Features <strong>hybrid (vector + weighted-graph) retrieval</strong> with intent routing, evidence confidence tiers, and a client-side <strong>"what-if" fusion slider</strong>.
+                    Multi-agent frameworks like LangGraph, AutoGen and CrewAI call the same model with different agents in a loop. Servers like SGLang evict cached prompts with <strong>LRU</strong>, and in a loop the agent used longest ago is <strong>exactly the one that runs next</strong>, so the cache thrashes. AgentKV gives the cache the workflow graph and evicts the agent that runs <strong>furthest in the future</strong>, then goes beyond the KVFlow paper with a <strong>Markov-chain policy</strong> that learns the workflow on its own and a <strong>GPU + CPU tier</strong> that prefetches the next agent before it runs.
                   </p>
 
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3.5 rounded-xl bg-theme-text/5 text-xs font-mono text-theme-text/80">
-                    <div>❖ Weighted KG (AUTHORED 0.95, RESOLVES 0.90)</div>
-                    <div>❖ Intent router (semantic: 80/20, relational: 20/80)</div>
-                    <div>❖ Recency decay with 0.35 floor + SQLite history</div>
-                  </div>
+                  <div class="bl-h">Demo video</div>
+                  <video class="bl-video" controls playsinline preload="metadata" aria-label="AgentKV demo video">
+                    <source src="/images/projects/agentkv-demo.mp4" type="video/mp4">
+                  </video>
 
-                  <div class="flex flex-wrap gap-2">
+                  <div class="bl-h">What it does</div>
+                  <ul class="bl-list">
+                    <li><b>Simulates a real cache.</b> GPU memory split into 16-token blocks (vLLM's PagedAttention idea) and a radix tree that stores shared prompt prefixes once, with ref counts and leaf-only eviction (SGLang).</li>
+                    <li><b>Five eviction policies.</b> LRU, an LRU-TailFirst fairness baseline, AgentKV (BFS steps-to-execution), AgentKV-Markov, and the Bélády "knows the future" oracle as a reference. Each policy is one <code>score()</code> function.</li>
+                    <li><b>Learns the workflow.</b> The Markov policy counts which step follows which while it runs and ranks agents by expected hitting time, so no graph has to be registered.</li>
+                    <li><b>Offloads instead of deleting.</b> Evicted agent prompts move to a 2 GiB CPU tier and are prefetched back before their agent runs, about 20x cheaper than recomputing them.</li>
+                    <li><b>Interactive visualizer.</b> A static site replays real steps from the engine and shows every eviction decision and its reason.</li>
+                  </ul>
+
+                  <div class="bl-h">How it works</div>
+                  <ol class="bl-steps">
+                    <li><b>Match.</b> Each request finds the longest cached prefix of its prompt in the radix tree.</li>
+                    <li><b>Lock.</b> The matched path is ref-counted so nothing a running request uses can be evicted.</li>
+                    <li><b>Evict.</b> If memory is short, the unlocked leaf with the highest policy score goes first (for AgentKV, the agent furthest from running).</li>
+                    <li><b>Insert.</b> New blocks are allocated and the new part of the prompt is added, splitting tree nodes without copying any KV block.</li>
+                    <li><b>Prefetch.</b> In the tiered engine, the next agent's prompt is copied back from CPU before it runs, making room only by moving out agents that run later.</li>
+                  </ol>
+
+                  <div class="bl-h">Results</div>
+                  <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 p-4 rounded-xl bg-theme-text/5 border border-theme-text/10 text-left">
+                    <div><div class="font-mondwest text-xl md:text-2xl text-theme-brand">13.1% → 64.9%</div><div class="font-sans text-xs text-theme-text/60">Hit rate on a 4-agent loop, equal to the Bélády oracle</div></div>
+                    <div><div class="font-mondwest text-xl md:text-2xl text-theme-brand">26.5% → 66.7%</div><div class="font-sans text-xs text-theme-text/60">Hit rate on a branching loop (Bélády 68.7%)</div></div>
+                    <div><div class="font-mondwest text-xl md:text-2xl text-theme-brand">−63%</div><div class="font-sans text-xs text-theme-text/60">Recomputed prefill, about 2,500 TFLOPs saved per trace</div></div>
+                    <div><div class="font-mondwest text-xl md:text-2xl text-theme-brand">154 → 0 ms</div><div class="font-sans text-xs text-theme-text/60">Modeled stall per request with CPU tier + prefetch</div></div>
+                    <div><div class="font-mondwest text-xl md:text-2xl text-theme-brand">10 / 10</div><div class="font-sans text-xs text-theme-text/60">Random seeds won over LRU (42.5 ± 1.9% vs 26.5 ± 2.5%)</div></div>
+                    <div><div class="font-mondwest text-xl md:text-2xl text-theme-brand">−46%</div><div class="font-sans text-xs text-theme-text/60">Extra stall cut by Markov prefetching on branching loops</div></div>
+                  </div>
+                  <p class="font-raleway text-xs text-theme-text/60 leading-relaxed">
+                    Llama-3-8B sizing, 200 requests per trace, mean of 10 seeds, across 7 experiments. AgentKV was never worse than LRU at any of the 14 points of the capacity sweep. It ties LRU when agent order is random, when one hub agent runs constantly (ReAct), and when most of each prompt is new text, and those losses are reported too. This is a simulation: hits, misses and recomputed tokens are exact counts, while stall times come from a stated cost model, not hardware measurements.
+                  </p>
+
+                  <div class="bl-h">How correctness is checked</div>
+                  <ul class="bl-list">
+                    <li>80 pytest tests that run in under a second.</li>
+                    <li>Differential tests: 300 random prompts go through the radix tree and a brute-force reference cache, and hit counts must match exactly.</li>
+                    <li>Invariants after every request: no block owned twice, no leaked blocks, and every ref count back to zero when idle.</li>
+                    <li>Benchmark sanity checks on every run: AgentKV is never below LRU and equals Bélády on the loop.</li>
+                  </ul>
+
+                  <div class="bl-h">Stack</div>
+                  <div class="flex flex-wrap gap-2 my-1">
                     <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Python</span>
-                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">FastAPI</span>
-                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">all-MiniLM-L6-v2</span>
                     <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">NumPy</span>
-                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">GitHub API</span>
-                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Groq</span>
-                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">SQLite</span>
-                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">React</span>
+                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">FastAPI</span>
+                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Pydantic v2</span>
+                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">pytest</span>
+                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">Prometheus</span>
+                    <span class="text-xs font-mono px-2.5 py-1 rounded-full border border-theme-text/15 bg-theme-text/5 text-theme-text/70">GitHub Pages</span>
                   </div>
 
                 </div>
 
                 <div class="bl-gallery">
                   <div class="bl-gallery-title">From the field</div>
-                  <!-- Add images: swap a .bl-shot div for <img class="bl-img" src="/images/projects/your-image.png" alt="what it shows"> -->
                   <div class="bl-shots">
-                    <div class="bl-shot">screenshot coming soon</div>
-                    <div class="bl-shot">screenshot coming soon</div>
+                    <img class="bl-img" src="/images/projects/agentkv-visualizer.png" alt="AgentKV interactive visualizer" loading="lazy">
+                    <img class="bl-img" src="/images/projects/agentkv-simulator.png" alt="Live simulator comparing four eviction policies side by side" loading="lazy">
+                    <img class="bl-img" src="/images/projects/agentkv-sweep.svg" alt="Hit rate versus cache size on the 4-agent loop" loading="lazy">
+                    <img class="bl-img" src="/images/projects/agentkv-stall.svg" alt="Modeled stall per request, BFS versus Markov prefetching" loading="lazy">
                   </div>
                 </div>
           </template>
@@ -926,13 +953,13 @@
     </div>
   </a>
 
-  <a href="https://github.com/sahil261005" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between p-6 rounded-2xl border border-theme-text/10 bg-theme-text/3 hover:bg-theme-text/6 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+  <a href="https://github.com/sahil261005/AgentKV" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between p-6 rounded-2xl border border-theme-text/10 bg-theme-text/3 hover:bg-theme-text/6 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
     <div>
       <div class="flex items-center justify-between mb-3">
-        <h4 class="font-mondwest text-2xl text-theme-text group-hover:text-theme-brand transition-colors">RepoLens</h4>
+        <h4 class="font-mondwest text-2xl text-theme-text group-hover:text-theme-brand transition-colors">AgentKV</h4>
         <span class="text-[11px] font-pixel px-2 py-0.5 rounded-full border border-theme-brand/20 bg-theme-brand/5 text-theme-brand">Python</span>
       </div>
-      <p class="font-raleway text-sm text-theme-text/70 leading-relaxed mb-4">GitHub retrieval-intelligence workbench showing which retrieved items made it into an answer and which were dead weight.</p>
+      <p class="font-raleway text-sm text-theme-text/70 leading-relaxed mb-4">Workflow-aware KV-cache simulator for multi-agent LLM serving: 13.1% → 64.9% hit rate over LRU, matching the Bélády oracle.</p>
     </div>
     <div class="flex items-center justify-end pt-4 border-t border-theme-text/10 text-xs font-pixel text-theme-text/60">
       <span class="group-hover:translate-x-1 transition-transform text-theme-brand">View Code →</span>
