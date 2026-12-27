@@ -15,4 +15,4 @@ A fantasy RPG-inspired portfolio showcasing my work in AI engineering, backend d
 - A quest log covering experience and achievements.
 - Secret Roll, a scroll-driven animated story.
 
-The repository contains the statically exported website, including HTML, JavaScript, styles, and visual assets.
+The repository contains the static website export, including HTML, JavaScript, styles, and visual assets.
