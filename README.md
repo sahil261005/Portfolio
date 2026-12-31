@@ -4,7 +4,7 @@ A fantasy RPG-inspired portfolio showcasing my work in AI engineering, backend d
 
 ## Featured projects
 
-- [HealthScribe](https://health-scribe-three.vercel.app) — prescription OCR and patient-history retrieval for medical-record intelligence.
+- [HealthScribe](https://health-scribe-three.vercel.app) — prescription OCR and retrieval of patient records to answer medical-history questions.
 - [VeriFrame](https://veri-frame.vercel.app) — multi-agent video forensics and deepfake detection.
 - [AgentKV](https://sahil261005.github.io/AgentKV/) — a workflow-aware KV-cache simulator for multi-agent LLM inference.
 
